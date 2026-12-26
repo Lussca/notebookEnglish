@@ -17,4 +17,11 @@ Página de estudo de inglês com foco em fala e pronúncia, usada junto com a Te
 
 ## Como roda
 
-A página foi feita para rodar como artefato no Claude, que fornece o banco de dados (`claude.use("db")`) e a voz (`claude.use("tts")`). Aberta fora do Claude, ela mostra as telas, mas não carrega nem salva dados. As aulas ficam no banco do artefato e não fazem parte deste repositório.
+O mesmo `index.html` funciona de dois jeitos:
+
+- **No Claude**, como artefato: o Claude fornece o banco de dados (`claude.use("db")`) e a voz (`claude.use("tts")`). É onde a Helena registra as aulas. Elas ficam no banco do artefato e não fazem parte deste repositório.
+- **Na web**, fora do Claude: a página usa a voz do navegador e salva o progresso só nele. Cada pessoa tem o seu, e limpar os dados do navegador apaga tudo. O Caderno não aparece, porque depende das aulas da Helena.
+
+## Publicar no GitHub Pages (grátis)
+
+No repositório: **Settings → Pages → Deploy from a branch → `main` → `/ (root)` → Save**. O site fica em `https://lussca.github.io/notebookEnglish/`.
